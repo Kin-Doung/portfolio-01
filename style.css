@@ -460,6 +460,25 @@ ul {
     line-height: 1.8;
 }
 
+/* CV Section Styles */
+.cv-section {
+    text-align: center;
+}
+
+.cv-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.cv-download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
 .education-item {
     margin-bottom: 1rem;
     padding-bottom: 1rem;

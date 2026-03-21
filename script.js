@@ -182,3 +182,20 @@ navStyle.textContent = `
 `;
 document.head.appendChild(navStyle);
 
+// CV Download Functionality
+const downloadBtn = document.getElementById('downloadCV');
+
+// Check if cv.pdf exists for download button visibility
+if (downloadBtn) {
+    fetch('cv.pdf', { method: 'HEAD' })
+        .then(response => {
+            if (!response.ok) {
+                // Hide download button if cv.pdf doesn't exist
+                downloadBtn.style.display = 'none';
+            }
+        })
+        .catch(() => {
+            downloadBtn.style.display = 'none';
+        });
+}
+
